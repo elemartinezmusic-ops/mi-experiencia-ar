@@ -1,0 +1,27 @@
+{
+  "imagePath": "image-targets/PORTADA_MOSCUUUUU_METRO_Mesa_de_trabajo_1_jpg_luminance.png",
+  "resources": {
+    "originalImage": "PORTADA_MOSCUUUUU_METRO_Mesa_de_trabajo_1_jpg_original.png",
+    "croppedImage": "PORTADA_MOSCUUUUU_METRO_Mesa_de_trabajo_1_jpg_cropped.png",
+    "thumbnailImage": "PORTADA_MOSCUUUUU_METRO_Mesa_de_trabajo_1_jpg_thumbnail.png",
+    "luminanceImage": "PORTADA_MOSCUUUUU_METRO_Mesa_de_trabajo_1_jpg_luminance.png"
+  },
+  "name": "PORTADA_MOSCUUUUU_METRO_Mesa_de_trabajo_1_jpg",
+  "type": "PLANAR",
+  "metadata": null,
+  "moveable": false,
+  "physicalWidthInMeters": null,
+  "properties": {
+    "top": 350,
+    "left": 0,
+    "width": 3300,
+    "height": 4400,
+    "isRotated": false,
+    "originalWidth": 3300,
+    "originalHeight": 5100
+  },
+  "userMetadataIsJson": true,
+  "loadAutomatically": true,
+  "created": 1795755680633,
+  "updated": 1795755680633
+}
